@@ -159,6 +159,80 @@ However, operating a scramjet on a passenger aircraft poses major combustion iss
 
 </p>
 
+
+<style>
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        color: black;
+    }
+
+    th, td {
+        text-align: left;
+        vertical-align: top;
+        padding: 18px 12px;
+        border-bottom: 1px solid #dddddd;
+    }
+
+    th {
+        font-weight: normal;
+        font-size: 17px;
+    }
+
+    td:first-child {
+        font-weight: bold;
+    }
+</style>
+
+<table>
+    <thead>
+        <tr>
+            <th>Engine Type</th>
+            <th>Typical Speed Range</th>
+            <th>Moving Parts / Compression</th>
+            <th>Airflow in Combustor</th>
+            <th>Main Limit for Commercial Hypersonics</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Turbojet / Turbofan</td>
+            <td>Subsonic to ~Mach 2.5–3+ (with specialized inlets)</td>
+            <td>Spinning compressor and turbine blades</td>
+            <td>Subsonic</td>
+            <td>Slowing Mach 5+ air creates extreme heat that would melt turbine blades.</td>
+        </tr>
+
+        <tr>
+            <td>Ramjet</td>
+            <td>Roughly Mach 2–5</td>
+            <td>No rotating turbine; forward speed + shock inlet compress air</td>
+            <td>Subsonic</td>
+            <td>Cannot start from zero speed; loses efficiency above ~Mach 5 due to high heat and gas dissociation.</td>
+        </tr>
+
+        <tr>
+            <td>Scramjet</td>
+            <td>Roughly Mach 5–10+ (experimental flights up to Mach 9.6)</td>
+            <td>No rotating turbine; forward speed + shock inlet compress air</td>
+            <td>Supersonic</td>
+            <td>Needs high speed to start; millisecond fuel mixing; sensitive to inlet unstart.</td>
+        </tr>
+
+        <tr>
+            <td>Combined-Cycle (TBCC)</td>
+            <td>Takeoff through hypersonic cruise (conceptually up to ~Mach 7+)</td>
+            <td>Pairs a turbine engine with ramjet/scramjet flowpaths</td>
+            <td>Switches from subsonic to supersonic</td>
+            <td>Extra weight, mechanical complexity, and risky mid-flight mode transitions.</td>
+        </tr>
+    </tbody>
+</table>
+
+
 </div>
     
 <hr>
