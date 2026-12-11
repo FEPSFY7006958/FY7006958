@@ -240,6 +240,94 @@ Fuel is subsequently injected into the compressed airflow within the combustion 
 </p>
 
 
+<div id="engine-efficiency-graph">
+    <h3>Variation of Propulsive Efficiency with Flight Mach Number</h3>
+
+    <svg viewBox="0 0 760 450"
+         width="100%"
+         role="img"
+         aria-label="Illustrative comparison of relative propulsive efficiency against Mach number for four engine types">
+
+        <!-- Grid lines -->
+        <g stroke="#dddddd" stroke-width="1">
+            <path d="M80 50 H700 M80 110 H700 M80 170 H700 M80 230 H700 M80 290 H700 M80 350 H700"/>
+            <path d="M80 50 V350 M204 50 V350 M328 50 V350 M452 50 V350 M576 50 V350 M700 50 V350"/>
+        </g>
+
+        <!-- Axes -->
+        <g stroke="black" stroke-width="2">
+            <path d="M80 50 V350 H700"/>
+        </g>
+
+        <!-- Y axis labels -->
+        <g fill="black" font-size="13" text-anchor="end">
+            <text x="68" y="355">0</text>
+            <text x="68" y="295">20</text>
+            <text x="68" y="235">40</text>
+            <text x="68" y="175">60</text>
+            <text x="68" y="115">80</text>
+            <text x="68" y="55">100</text>
+        </g>
+
+        <!-- X axis labels -->
+        <g fill="black" font-size="13" text-anchor="middle">
+            <text x="80" y="373">0</text>
+            <text x="204" y="373">2</text>
+            <text x="328" y="373">4</text>
+            <text x="452" y="373">6</text>
+            <text x="576" y="373">8</text>
+            <text x="700" y="373">10</text>
+        </g>
+
+        <!-- Axis titles -->
+        <g fill="black" font-size="15" font-weight="bold">
+            <text x="390" y="420" text-anchor="middle">
+                Flight Mach Number (Mach)
+            </text>
+            <text transform="translate(20 200) rotate(-90)"
+                  text-anchor="middle">
+                Relative Propulsive Efficiency (Index)
+            </text>
+        </g>
+
+        <!-- Engine curves: illustrative only -->
+        <path d="M80 300 C160 230 230 180 300 185
+                 S390 230 430 300"
+              fill="none" stroke="#2878B5"
+              stroke-width="3"/>
+
+        <path d="M204 320 C250 240 290 160 340 145
+                 S390 180 420 260"
+              fill="none" stroke="#E69F00"
+              stroke-width="3"/>
+
+        <path d="M390 320 C430 250 480 130 550 105
+                 S640 130 700 220"
+              fill="none" stroke="#26966D"
+              stroke-width="3"/>
+
+        <path d="M80 310 C160 250 230 170 300 145
+                 S430 120 500 125
+                 S610 170 700 250"
+              fill="none" stroke="#9565A6"
+              stroke-width="3" stroke-dasharray="7 4"/>
+
+    </svg>
+
+    <!-- Legend -->
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px; font-size:13px;">
+        <span style="color:#2878B5;">━━ Turbojet / Turbofan</span>
+        <span style="color:#E69F00;">━━ Ramjet</span>
+        <span style="color:#26966D;">━━ Scramjet</span>
+        <span style="color:#9565A6;">┄┄ Combined-Cycle</span>
+    </div>
+
+    <p style="font-size:12px; color:#666; text-align:center;">
+        Note: Conceptual illustration only. Curves do not represent experimentally measured efficiency values.
+    </p>
+</div>
+
+
 
 <h3>Flight stability, control and testing limitations</h3>
 
